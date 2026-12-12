@@ -1,0 +1,2 @@
+.knowledge-hub-status { cursor: pointer; }
+.knowledge-hub-status.is-problem { color: var(--text-error); }

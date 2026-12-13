@@ -9,3 +9,7 @@
 .knowledge-hub-ask form { display: flex; flex-direction: column; gap: 0.5em; margin-bottom: 1em; }
 .knowledge-hub-ask textarea { width: 100%; resize: vertical; }
 .knowledge-hub-answer { line-height: 1.5; }
+.knowledge-hub-suggestions { margin-top: 1em; padding-top: 0.6em; border-top: 1px solid var(--background-modifier-border); }
+.knowledge-hub-suggestions li { margin-bottom: 0.6em; }
+.knowledge-hub-actions { display: flex; gap: 0.4em; margin-top: 0.25em; }
+.knowledge-hub-actions button { font-size: var(--font-ui-smaller); padding: 2px 8px; height: auto; }

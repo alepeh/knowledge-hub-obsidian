@@ -1,7 +1,7 @@
 {
   "id": "knowledge-hub-sync",
   "name": "Knowledge Hub Sync",
-  "version": "0.53.0",
+  "version": "0.54.0",
   "minAppVersion": "1.5.0",
   "description": "Edit a knowledge hub repository as a vault, on desktop and phone. Sign in, pick nothing else: notes, links and files sync over HTTPS.",
   "author": "Pehm AI Labs",

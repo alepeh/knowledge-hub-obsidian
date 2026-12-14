@@ -82,3 +82,13 @@ a.khn-chip { color: var(--link-color); }
 .khn-diff { white-space: pre-wrap; font-size: var(--font-ui-small); }
 .khn-diff .is-add { background: rgba(var(--color-green-rgb), .15); }
 .khn-diff .is-del { background: rgba(var(--color-red-rgb), .15); text-decoration: line-through; }
+
+/* Today's journal note (ADR-261214-h2t) */
+.khn-today { margin-top: 10px; }
+.khn-list { display: flex; flex-direction: column; gap: 4px; }
+.khn-when { display: flex; align-items: baseline; gap: 8px; font-size: var(--font-ui-small); }
+.khn-when .khn-year { min-width: 72px !important; color: var(--text-muted); font-weight: var(--font-normal); }
+.khn-today-side { flex: 1; min-width: 220px; display: flex; flex-direction: column; gap: 10px; }
+.khn-todo { font-size: var(--font-ui-small); padding: 2px 0; }
+.khn-todo a { color: var(--text-accent); text-decoration: none; }
+.khn-todo a:hover { text-decoration: underline; }
